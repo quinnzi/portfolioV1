@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@keyframes comeIn {
+   0%{
+    opacity: 0%;
+   }
+      100%{
+    opacity: 95%;
+   }
+}
+
+.daisy{
+    position: relative;
+    bottom: 0;
+    height: 20vh;
+    margin: -.3rem 2rem;
+}
+
+#daisy1{
+    filter: hue-rotate(90deg);
+}
+
+#daisy2{
+    filter: hue-rotate(140deg);
+}
+
+#daisy3{
+    filter: hue-rotate(200deg);
+}
+
+#daisy4{
+    filter: hue-rotate(270deg);
+}
+
+#daisy5{
+    filter: hue-rotate(340deg);
+}
+
+.popUp{
+    border: black groove 3px;
+    border-radius: 25px 10px 30px;
+    box-shadow: rgb(34, 32, 25) 5px 2px 3px;
+    margin: 2rem;
+    display: none;
+    animation-name: comeIn;
+    animation-duration: 2.5s;
+    animation-timing-function: ease-in;
+ 
+}
