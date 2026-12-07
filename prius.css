@@ -18,6 +18,11 @@
     bottom: 0;
     height: 20vh;
     margin: -.3rem 2rem;
+    transition: 1s transform;
+}
+
+.daisy:active{
+transform: scale(2);
 }
 
 #daisy1{
@@ -44,33 +49,51 @@
     border: black groove 3px;
     border-radius: 25px 10px 30px;
     box-shadow: rgb(34, 32, 25) 5px 2px 3px;
-    margin: 2rem;
+    margin: 1.5rem;
+      border-radius: 55%; padding: 2rem; 
+    position: absolute; 
+    z-index: 9999; 
+    margin: 1.5rem 3rem;
+   
     display: none;
     animation-name: comeIn;
-    animation-duration: 2.5s;
+    animation-duration: 1.8s;
     animation-timing-function: ease-in;
  
 }
-
+.popUp p{
+    margin: 0;
+}
 h1, h2, h3, h4 {
-
+font-family: 'Manufacturing Consent'; font-size: 6rem; color: #14a800; display: inline; border-bottom: #14a800 dashed 3px;
 }
 
-p{
 
+
+p, a{
+font-family: 'Germania One'; font-size: 1.5rem; color: #14a800; margin:4rem 5rem;
 }
 
 .topH{
-    font-family: 'Manufacturing Consent'; font-size: 5.6rem; color: #030303; display: inline; padding: 2rem;
+    font-family: 'Manufacturing Consent'; font-size: 5.6rem; color: #030303; display: inline; padding: 1rem; border-bottom: unset;
 }
 .navButton{
     padding: 1rem; box-shadow: rgb(20, 67, 99) 5px 2px 2px; font-family: 'Germania One';
-    font-size: 1.5rem; border-radius: 25px; background-color: rgb(8, 8, 8); border: groove rgb(219, 255, 227) 4px; color: rgb(219, 255, 227);
+    font-size: 1.5rem; border-radius: 25px; 
+    background-color: rgb(8, 8, 8); border: groove rgb(219, 255, 227) 4px; 
+    color: rgb(219, 255, 227); margin: 0;
 }
 
+.pCon{
+    width: 70%; background-color: rgba(29, 182, 80, 0.842); border-radius: 30px; display: flex; margin: 4.5rem;
+}
+
+.pHead{
+    font-family: Tilt Prism; color: rgb(240, 238, 238);
+}
 #titleCon{
     border-top-right-radius: 35%; border-top-left-radius: 65%; border-bottom-right-radius: 45%; 
-    border-bottom-left-radius: 25%; height: 50vh; background-color: rgb(245, 245, 245); box-shadow: rgb(20, 67, 99) 5px 2px 2px;
+    border-bottom-left-radius: 25%; height: 50vh; background-color: rgba(245, 245, 245, 0.945); box-shadow: rgb(20, 67, 99) 5px 2px 2px;
     display: flex; flex-direction: column; align-items: center; justify-content: center; width: 60%; align-self: center;
 }
 
@@ -79,4 +102,8 @@ p{
     background-size: cover; background-repeat: no-repeat; 
     display: flex; width: 100%; align-items: center; 
     justify-content: center; height: 80vh;
+}
+
+#contactMe{
+    top: 3rem; right: 2rem; position: absolute;
 }

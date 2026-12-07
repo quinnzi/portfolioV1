@@ -3,10 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
+
     <link rel="stylesheet" href="prius.css">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Germania+One&family=Manufacturing+Consent&family=Monoton&family=Tilt+Prism&display=swap" rel="stylesheet">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Audiowide&family=Germania+One&family=Manufacturing+Consent&family=Monoton&family=Tilt+Prism&display=swap" rel="stylesheet">
     <title>Portfolio Fine</title>
 </head>
 <body style="display: flex; flex-direction: column; justify-content: center; width: 100%;">
@@ -28,8 +29,8 @@
     </div>
 
 
-    <a class="navButton"
-        style="top: 5rem; right: 2rem;">
+    <a class="navButton" id="contactMe"
+        >
         Contact Me
     </a>
 
@@ -37,10 +38,12 @@
     <section id="titleCon">
 
         <h1 class="topH">Hi, I'm
-            <p style="font-family: 'Manufacturing Consent'; font-size: 5.6rem; color: #14a800; display: inline;"> Q!</p>
+            <p style="font-family: 'Manufacturing Consent'; font-size: 5.6rem; color: #14a800; display: inline; margin: 0;">
+                Quinn Mu!
+            </p>
         </h1>
 
-        <p style="font-family: 'Germania One'; font-size: 1.5rem; color: #020202b2; margin:0 5rem;"></p>
+        <p style="font-family: 'Germania One'; font-size: 1.5rem; color: #020202b2; margin:0 5rem;"> Full Stack Web Developer | Writer | Mechatronics Student </p>
 
     </section>
 
@@ -52,44 +55,43 @@
 
     <div>
     <img src="flower.png" class="daisy" id="daisy1">
-    <div style="background-color: aquamarine; width: 12rem; border-radius: 55%; padding: 1.5rem; 
-    position: absolute; z-index: 9999; margin-top: 1rem;"  class="popUp">
+    <div class="popUp" id="aboutMe" style="background-color: aquamarine;">
         <p style="font-family: 'Germania One'; 
-        font-size: 1.5rem; text-align: center;">About Me</p>
+        font-size: 1.5rem; text-align: center; margin: 0;">About Me</p>
     </div>
     </div>
 
     <div>
-        <img src="flower.png" class="daisy" id="daisy2" >
+        <img src="flower.png" class="daisy" id="daisy2" title="Click me to see projects!">
         <div style="background-color: rgb(127, 168, 255); width: 12rem; padding: 1.5rem; 
          border-radius: 55%; position: absolute; z-index: 9999;
-         margin-top: 1rem;" class="popUp">
+         margin-top: 1rem;" class="popUp" id="Projects">
              <p style="font-family: 'Germania One'; 
             font-size: 1.5rem; text-align: center;">Projects</p>
         </div>
     </div>
 
     <div>
-        <img src="flower.png" class="daisy" id="daisy3" >
+        <img src="flower.png" class="daisy" id="daisy3" title="Click me to see skills!">
         <div style="background-color: rgb(229, 127, 255); width: 12rem; padding: 1.5rem; 
          border-radius: 55%; position: absolute; z-index: 9999; 
-         margin-top: 1rem;"  class="popUp">
+         margin-top: 1rem;"  class="popUp" id="Skills">
              <p style="font-family: 'Germania One'; 
             font-size: 1.5rem; text-align: center;">Skills</p>
          </div>
     </div>
 
     <div>
-    <img src="flower.png" class="daisy" id="daisy4" >
-        <div style="background-color: rgb(255, 127, 244)"  class="popUp">
+    <img src="flower.png" class="daisy" id="daisy4" title="Click me to see languages!">
+        <div style="background-color: rgb(255, 127, 244)"  class="popUp" id="Languages">
             <p style="font-family: 'Germania One'; 
             font-size: 1.5rem; text-align: center;" >Languages</p>
         </div>
     </div>
 
     <div>
-    <img src="flower.png" class="daisy" id="daisy5" >
-        <div style="background-color: rgb(255, 225, 127);"  class="popUp">
+    <img src="flower.png" class="daisy" id="daisy5" title="Click me to see accolades!">
+        <div style="background-color: rgb(255, 225, 127);"  class="popUp" id="Accolades">
             <p style="font-family: 'Germania One'; 
             font-size: 1.5rem; text-align: center;">Accolades</p>
         </div>
@@ -99,85 +101,87 @@
 
 </div>
 
-<section style="height: 100vh; background-image: url(646207.jpg); width: 100%;">
-<div style="background-color: #030303da; height: 100vh; width: 100%; padding-top: 16rem; text-align: center;">
-    <h1 style="font-family: 'Manufacturing Consent'; font-size: 6rem; color: #14a800; display: inline; border-bottom: #14a800 dashed 3px;">
-        About Me
+
+
+
+<section style="background-image: url(646207.jpg); width: 100%;">
+
+<div style="background-color: #030303da; width: 100%; padding-top: 16rem; text-align: center;">
+    <h1>
+    About Me
     </h1>
-     <p style="font-family: 'Germania One'; font-size: 1.5rem; color: #14a800; margin:4rem 5rem;">
-       I'm Quinn, more commonly known as qwinnzi online. I started coding when I was 14 in Python. I dropped it, then picked it back up when I was around 15 and I started making my first project.at 15. I do have interests outside of coding however. I enjoy writing fiction stories
-       in my freetime as well as learning latin. You can find some of my works on this page! I write poetry, short stories, and opinion pieces.
-       I also make sites in gnenerl
-       I was born in the South Eastern United States and i am also a member of hackclub! 
+     <p style="padding: 3rem 10rem; line-height: 2.3; margin: 0;">
+       I'm Quinn, more commonly known as Qweezi online. I was born in the US, and joined hack club in 2026. 
+       I started coding in Python when I was 14. After briefly dropping it, 
+       however, I began learning HTML, CSS, and Node.js when I was around 15. I've loved it ever since.
+       In addition, I have interests outside of coding! I enjoy writing fiction stories, 
+       reading anything interesting, 
+       playing the ukelele, crocheting,
+       and learning latin. You can find some of my writing works on this page, 
+       as well as some of my favorite books! 
+      
 
    </p>
 </div>
 </section>
 
-<section style="height: 100vh; background-image: url(646207.jpg); width: 100%;">
-<div style="background-color: #030303da; height: 100vh; width: 100%; padding-top: 16rem; text-align: center;">
+
+<section style="background-image: url(646207.jpg); width: 100%;">
+<div style="background-color: #030303da; width: 100%; padding-top: 16rem; text-align: center; ">
     <h1 style="font-family: 'Manufacturing Consent'; font-size: 6rem; color: #14a800; display: inline; border-bottom: #14a800 dashed 3px;">
-        All of my projects thus far:
+        Some Projects of Mine!
     </h1>
-     <p style="font-family: 'Germania One'; font-size: 1.5rem; color: #14a800; margin:0 5rem;">
-        These are all of the projects.  I've worked on these since I've began my coding journey!
+     <p style="font-family: 'Germania One'; font-size: 1.5rem; color: #14a800; margin:4rem 5rem;">
+       I've worked on all of these projects since I've began my coding journey!
 
    </p>
 
-   <div>   
+<section style="display: flex; flex-direction: column; align-items: center; justify-content: center;">
+  
+    <div class="pCon">   
+        <img src="globe.gif" height="100%">
+        <div>
+            <h2 class="pHead">Geospin</h2>
+            <p style="color: rgb(238, 238, 238);">This is a project wherein you spin a globe, and it lands on a random country. 
+                It gives you information on any random country. Made with JS, HTML, and Globe.gl</p>
+            <a href="https://github.com/quinnzi/geo-hero" style="color: rgb(238, 238, 238);">Link to the code!</a>
+        </div> 
+
+</div>
+
+<div  class="pCon" style="background-color: rgba(63, 226, 255, 0.95); width: 90%;">
+    <img src="lively-sea.gif">
     <div>
-       insert project demo
-   </div> 
-<h2>Geospin</h2>
-<p>This is a project wherein you spin a globe, and it lands on a random country. It gives you information on any random country. Made with JS, HTML, and Globe.gl</p>
-<a href="github thing">Repository Link</a>
+        <h2 class="pHead" style="font-family: 'monoton'; font-size: 4rem;">The Greatest Atlantis Competition Site</h2>
+        <p style="color: rgb(238, 238, 238);">This is a site I made for a program in Hack Club wherein we 3D modeled things for the grand prize of a 3D printer. This competition had us make the same models and vote on whoevers was best. Made with Supabase, HTML, and JS!</p>
+        <a href="" style="color: rgb(238, 238, 238);">Repository Link</a>
+    </div>
 </div>
 
-<div>
-<div>
-insert project demo
-</div> 
-<h2>The Greatest Atlantis Competition Site</h2>
-<p>This is a site I made for a program in Hack Club wherein we 3D modeled things for the grand prize of a 3D printer. This competition had us make the same models and vote on whoevers was best. Made with Supabase, HTML, and JS!</p>
-<a href="github thing">Repository Link</a>
+<div  class="pCon" style="background-color: rgba(0, 0, 0, 0.95);">
+
+<img src="murder-beez.gif">
+    <div> 
+        <h2 class="pHead" style="font-family: 'Germania One'; color: #19ca02;">Murder Beez</h2>
+        <p style="color: rgb(238, 238, 238);">This is a program I made to practice for a spelling bee. It says a word to you and has you spell it. In addition, it gives you the definition, example sentence, and language of origin. Uses the Wikimedia API, Puter.js, Node.js, Vanilla JS, and HTML</p>
+        <a href="github thing" style="color: rgb(238, 238, 238);">Repository Link</a>
+    </div>
 </div>
 
-<div>
-<div>
-<img src="ag robot">
-</div> 
-<h2>Murder Beez</h2>
-<p>This is a program I made to practice for a spelling bee. It says a word to you and has you spell it. In addition, it gives you the definition, example sentence, and language of origin. Uses the Wikimedia API, Puter.js, Node.js, Vanilla JS, and HTML</p>
-<a href="github thing">Repository Link</a>
+
+<div class="pCon" style="background-color: rgba(14, 204, 172, 0.95);">
+
+    <img src="AM.png">
+
+    <div>
+        <h2 style="color: black; font-family: AudioWide; font-size: 5.5rem; margin: 2rem;">AM (Agricultural Machine)</h2>
+        <p style="color: rgb(238, 238, 238);">This is an agricultural robot I made for a science presentation at my school. It automatically detects the moisture of the plants soil and waters it an appropriate amount</p>
+        <a href="github thing" style="color: rgb(238, 238, 238);">Repository Link</a>
+    </div>
+
 </div>
 
-<div>
-<div>
-<img src="ag robot">
-</div> 
-<h2>Dandilyland</h2>
-<p>This is a work in progress board game I'm making. It's a play on the children's game Candyland. Unlike Dandilyland, this game has themed tiles. You have to go 200 tiles without being murdered by the forest.</p>
-<a href="github thing">Repository Link</a>
-</div>
-
-<div>
-<div>
-<img src="ag robot">
-</div> 
-<h2><a>Get Bact Home</a></h2>
-<p>This is a game I made for a game jam in 3 days. All of the NPCs are based on types of Bacteria! </p>
-<a href="github thing">Repository Link</a>
-</div>
-
-<div>
-<div>
-<img src="ag robot">
-</div> 
-<h2>AM</h2>
-<p>This is an agricultural robot I made for a science presentation at my school. It automatically detects the moisture of the plants soil and waters it an appropriate amount</p>
-<a href="github thing">Repository Link</a>
-</div>
-
+</section>
 
 </section>
 
@@ -189,44 +193,57 @@ insert project demo
 <script>
 
   
+const rawDaisies = document.getElementsByClassName("daisy")
+const daisies = Array.from(rawDaisies)
 
-
+daisies.forEach(d =>{
+    d.addEventListener('click', ()=>{
+        
+    })
+})
 
     document.getElementById("daisy1").addEventListener('mouseover', ()=>{
     document.getElementById("daisy1").src = "flower.gif"
-
+    document.getElementById("aboutMe").style.display = 'block'
     })
     document.getElementById("daisy1").addEventListener('mouseout', ()=>{
     document.getElementById("daisy1").src = "flower.png"
+    document.getElementById("aboutMe").style.display = 'none'
     })
 
     document.getElementById("daisy2").addEventListener('mouseover', ()=>{
-    document.getElementById("daisy2").src = "flower.gif"})
+    document.getElementById("daisy2").src = "flower.gif"
+    document.getElementById("Projects").style.display = 'block'})
 
     document.getElementById("daisy2").addEventListener('mouseout', ()=>{
     document.getElementById("daisy2").src = "flower.png"
+    document.getElementById("Projects").style.display = 'none'
     })
 
     document.getElementById("daisy3").addEventListener('mouseover', ()=>{
     document.getElementById("daisy3").src = "flower.gif"
-    })
+    document.getElementById("Skills").style.display = 'block'})
     document.getElementById("daisy3").addEventListener('mouseout', ()=>{
     document.getElementById("daisy3").src = "flower.png"
+    document.getElementById("Skills").style.display = 'none'
     })
 
 
     document.getElementById("daisy4").addEventListener('mouseover', ()=>{
     document.getElementById("daisy4").src = "flower.gif"
-    })
+    document.getElementById("Languages").style.display = 'block'    })
     document.getElementById("daisy4").addEventListener('mouseout', ()=>{
     document.getElementById("daisy4").src = "flower.png"
+        document.getElementById("Languages").style.display = 'none'
+    
     })
 
-    document.getElementById("daisy5").addEventListener('mouseover', ()=>{vfssfcd dsds dsdds
+    document.getElementById("daisy5").addEventListener('mouseover', ()=>{
     document.getElementById("daisy5").src = "flower.gif"
-    })
+    document.getElementById("Accolades").style.display = 'block'    })
     document.getElementById("daisy5").addEventListener('mouseout', ()=>{
     document.getElementById("daisy5").src = "flower.png"
+    document.getElementById("Accolades").style.display = 'none'
     })
 </script>
 </html>
